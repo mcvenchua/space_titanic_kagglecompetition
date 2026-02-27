@@ -1,0 +1,8 @@
+PassengerId: split this into two parts as two features: 123_12 into 123 and 12
+Planet: use one-hot coding
+VIP: simply one-bit
+cabin: into 3 parts: D, 131, P
+destination: one-hot
+cryosleep: one bit
+Age,VIP,RoomService,FoodCourt,ShoppingMall,Spa,VRDeck: int/float
+Name： 字段分析模式
